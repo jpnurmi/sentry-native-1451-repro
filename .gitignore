@@ -1,0 +1,8 @@
+build/
+out/
+.vs/
+.vscode/
+.idea/
+.sentry-native/
+CMakeLists.txt.user
+CMakeUserPresets.json

@@ -1,0 +1,9 @@
+[submodule "physfs"]
+	path = physfs
+	url = https://github.com/icculus/physfs.git
+[submodule "SDL"]
+	path = SDL
+	url = https://github.com/libsdl-org/SDL.git
+[submodule "sentry-native"]
+	path = sentry-native
+	url = https://github.com/getsentry/sentry-native.git
